@@ -1,0 +1,44 @@
+         body{
+                background-color: AEDEFC;
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+                justify-content: center;
+                border-width: 2px;
+            }
+            h1{
+                background-color: EDFFF0;
+                border-style: outset;
+                border-radius: 10px;
+                padding: 20px;
+            }
+            h2{
+            display: flex;
+            align-self: center;
+            }
+            button{
+                display: flex;
+                justify-content: center;
+            }
+            div{
+                background-color: EDFFF0;
+                color: rgb(72, 69, 69);
+                border-width: 4px;
+                border-color: gray;
+                border-style: outset;
+                padding: 10px;
+                border-radius: 15px;
+                }
+            .TopBottom{
+                background-color: AEDEFC;
+            }
+            h3{
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+                 
+            }
+            #B{
+            display: flex;
+            align-self: center;
+            }
